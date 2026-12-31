@@ -1,35 +1,38 @@
 
+  
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080d1b">
-<title>The Last Frame of 2026 ❤️</title>
+<title>The Last Frame of 2026 ♡</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500;600&family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Dancing+Script:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --bg: #080d1b;
-  --navy: #101a30;
-  --gold: #d9bc84;
-  --gold-light: #f2dfb4;
-  --cream: #f5eddf;
-  --muted: #a6a9b9;
-  --pink: #e9b5c6;
+  --bg: #080b19;
+  --gold: #e7c994;
+  --pink: #e9b9cb;
+  --white: #f8f2ed;
+  --muted: #aaa8b7;
 }
 
-* { box-sizing: border-box; margin: 0; padding: 0; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   background: var(--bg);
-  color: var(--cream);
+  color: var(--white);
   font-family: 'DM Sans', sans-serif;
   overflow-x: hidden;
-  font-weight: 300;
 }
 
 body::before {
@@ -37,155 +40,159 @@ body::before {
   position: fixed;
   inset: 0;
   pointer-events: none;
-  z-index: 5;
-  opacity: .13;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E");
+  z-index: 10;
+  opacity: .15;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E");
 }
 
-button { font: inherit; cursor: pointer; }
-
-h1, h2, h3 {
-  font-family: 'Cormorant Garamond', serif;
-  font-weight: 400;
+button, a {
+  font-family: inherit;
 }
 
-.gold { color: var(--gold); }
-.pink { color: var(--pink); }
-
-.script {
-  font-family: 'Dancing Script', cursive;
-  color: var(--gold-light);
+button {
+  cursor: pointer;
 }
 
-.eyebrow {
-  font-size: 10px;
-  letter-spacing: 4px;
-  color: var(--gold);
-  text-transform: uppercase;
+a {
+  color: inherit;
+  text-decoration: none;
 }
 
-.section {
+section {
   padding: 100px 22px;
-  position: relative;
 }
 
 .container {
-  max-width: 950px;
+  max-width: 1000px;
   margin: auto;
 }
 
-.center { text-align: center; }
-
-.section-title {
-  font-size: clamp(38px, 8vw, 68px);
-  margin: 20px 0;
-  line-height: 1.08;
+.center {
+  text-align: center;
 }
 
-.section-desc {
+.gold {
+  color: var(--gold);
+}
+
+.script {
+  font-family: 'Dancing Script', cursive;
+  color: var(--pink);
+}
+
+.heading {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(38px, 7vw, 65px);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.subheading {
   color: var(--muted);
-  max-width: 540px;
-  margin: 0 auto;
+  margin-top: 16px;
   line-height: 1.8;
   font-size: 14px;
 }
 
-.line {
-  width: 55px;
-  height: 1px;
-  background: var(--gold);
-  margin: 25px auto;
-}
-
-.glow {
-  position: absolute;
-  width: 300px;
-  height: 300px;
-  background: rgba(179, 145, 93, .10);
-  filter: blur(100px);
-  border-radius: 50%;
-  pointer-events: none;
-}
-
 .btn {
-  display: inline-block;
-  background: var(--gold);
-  color: #111522;
-  padding: 15px 29px;
-  border: 0;
-  border-radius: 50px;
-  font-size: 11px;
-  letter-spacing: 1.8px;
-  text-transform: uppercase;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px 28px;
+  border-radius: 40px;
+  background: linear-gradient(135deg, #e7c994, #d9aebd);
+  color: #10101a;
+  font-size: 13px;
+  font-weight: 700;
+  border: none;
   transition: .3s;
+  text-decoration: none;
+  cursor: pointer;
 }
 
 .btn:hover {
   transform: translateY(-3px);
-  background: var(--gold-light);
+  box-shadow: 0 0 30px #e7c99440;
 }
 
 .btn-outline {
   background: transparent;
-  border: 1px solid rgba(217,188,132,.45);
-  color: var(--gold-light);
+  border: 1px solid #e7c99470;
+  color: var(--gold);
 }
 
-.btn-outline:hover {
-  background: rgba(217,188,132,.10);
-}
-
-/* INTRO */
-
-#intro {
+.hero {
   min-height: 100svh;
   display: flex;
   justify-content: center;
   align-items: center;
-  text-align: center;
-  padding: 30px 20px;
+  position: relative;
   overflow: hidden;
+  padding: 60px 20px;
   background:
-    radial-gradient(ellipse at 50% 40%, #1c2942 0%, #10182a 30%, #080d1b 75%);
+    radial-gradient(ellipse at 50% 40%, #36304f 0%, transparent 60%),
+    radial-gradient(ellipse at 10% 90%, #402335 0%, transparent 50%),
+    #080b19;
 }
 
-#intro .glow {
-  left: 50%;
-  top: 30%;
-  transform: translate(-50%, -50%);
-  width: 500px;
-  height: 500px;
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+  text-align: center;
 }
 
-.intro-content { position: relative; z-index: 2; }
-
-.intro-year {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(85px, 24vw, 180px);
-  line-height: 1;
+.small-label {
   letter-spacing: 5px;
-  color: var(--gold-light);
-  text-shadow: 0 0 50px rgba(217,188,132,.15);
+  font-size: 10px;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-bottom: 30px;
 }
 
-.intro-title {
-  font-size: clamp(28px, 7vw, 52px);
-  line-height: 1.1;
-  margin: 22px 0;
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(55px, 12vw, 110px);
+  font-weight: 400;
+  line-height: .95;
 }
 
-.intro-text {
-  max-width: 420px;
-  margin: 0 auto 35px;
-  font-size: 14px;
-  line-height: 1.9;
+.hero h1 span {
+  display: block;
+  font-style: italic;
+  color: var(--gold);
+}
+
+.hero .script {
+  font-size: clamp(26px, 5vw, 40px);
+  margin: 30px 0;
+}
+
+.hero p {
   color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.hero-glow {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: #e7c99412;
+  filter: blur(50px);
+  animation: glow 5s infinite alternate;
+}
+
+@keyframes glow {
+  from { transform: scale(.8); opacity: .4; }
+  to { transform: scale(1.4); opacity: .9; }
 }
 
 .stars {
   position: absolute;
   inset: 0;
-  overflow: hidden;
   pointer-events: none;
 }
 
@@ -193,440 +200,326 @@ h1, h2, h3 {
   position: absolute;
   width: 2px;
   height: 2px;
+  background: #fff;
   border-radius: 50%;
-  background: #f3dfb5;
-  animation: twinkle 3s infinite ease-in-out;
+  animation: twinkle 3s infinite alternate;
 }
 
 @keyframes twinkle {
-  0%, 100% { opacity: .15; transform: scale(.7); }
-  50% { opacity: 1; transform: scale(1.6); }
+  from { opacity: .2; }
+  to { opacity: 1; }
 }
 
-@keyframes fadeUp {
-  from { opacity: 0; transform: translateY(25px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-.intro-content > * {
-  animation: fadeUp 1.2s both;
-}
-
-.intro-content > *:nth-child(2) { animation-delay: .2s; }
-.intro-content > *:nth-child(3) { animation-delay: .4s; }
-.intro-content > *:nth-child(4) { animation-delay: .6s; }
-.intro-content > *:nth-child(5) { animation-delay: .8s; }
-
-/* NAV */
-
-.music-control {
-  position: fixed;
-  right: 17px;
-  top: 17px;
-  z-index: 20;
-  background: rgba(18,27,45,.92);
-  border: 1px solid rgba(217,188,132,.35);
-  border-radius: 50px;
-  color: var(--gold-light);
-  padding: 10px 15px;
-  font-size: 11px;
-  backdrop-filter: blur(10px);
-}
-
-.top-label {
-  position: fixed;
-  left: 17px;
-  top: 22px;
-  z-index: 20;
-  font-family: 'Cormorant Garamond', serif;
-  letter-spacing: 2px;
-  font-size: 13px;
+.section-label {
   color: var(--gold);
-}
-
-/* MEMORIES */
-
-#memories {
-  background: linear-gradient(180deg, #080d1b, #10172a 50%, #080d1b);
+  letter-spacing: 4px;
+  font-size: 10px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
 }
 
 .memory-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
-  margin-top: 55px;
+  margin-top: 50px;
 }
 
 .memory-card {
-  position: relative;
-  overflow: hidden;
-  border: 1px solid rgba(217,188,132,.18);
-  background: #121b2c;
+  background: #ffffff08;
+  border: 1px solid #ffffff12;
+  padding: 12px;
   border-radius: 5px;
-  transition: transform .4s, border-color .4s;
-}
-
-.memory-card:hover {
-  transform: translateY(-6px);
-  border-color: rgba(217,188,132,.5);
-}
-
-.memory-image {
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  background:
-    linear-gradient(135deg, rgba(217,188,132,.07), rgba(100,116,155,.12)),
-    #1b263c;
-  overflow: hidden;
-}
-
-.memory-image img,
-.memory-image video {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.memory-caption { padding: 18px; }
-
-.memory-caption small {
-  color: var(--gold);
-  letter-spacing: 2px;
-  font-size: 9px;
-  text-transform: uppercase;
-}
-
-.memory-caption h3 {
-  font-size: 25px;
-  margin: 9px 0;
-}
-
-.memory-caption p {
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.7;
-}
-
-/* WRAPPED */
-
-.wrapped-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 15px;
-  margin-top: 45px;
-}
-
-.wrap-card {
-  padding: 30px 20px;
-  border: 1px solid rgba(217,188,132,.2);
-  background: linear-gradient(135deg, rgba(217,188,132,.07), rgba(17,27,45,.5));
-  border-radius: 5px;
-}
-
-.wrap-card .number {
-  font-family: 'Cormorant Garamond', serif;
-  color: var(--gold-light);
-  font-size: 45px;
-  margin-bottom: 8px;
-}
-
-.wrap-card p {
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.6;
-}
-
-/* LETTER */
-
-#letter {
-  background:
-    radial-gradient(ellipse at 50% 50%, #1a253c 0%, #080d1b 75%);
-}
-
-.envelope {
-  width: min(100%, 430px);
-  min-height: 250px;
-  margin: 50px auto;
-  position: relative;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background: #c9ad7e;
-  border-radius: 5px;
-  box-shadow: 0 20px 80px rgba(0,0,0,.35);
-  overflow: hidden;
-  cursor: pointer;
-  transition: .5s;
-}
-
-.envelope:hover { transform: translateY(-5px); }
-
-.envelope::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(135deg, #e2c99f, #ad8d60);
-  clip-path: polygon(0 0, 100% 0, 50% 65%);
-  z-index: 1;
-}
-
-.envelope::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(45deg, #ad8d60, #e4cda4);
-  clip-path: polygon(0 100%, 50% 55%, 100% 100%);
-}
-
-.envelope-content {
-  position: relative;
-  z-index: 2;
-  text-align: center;
-  color: #172035;
-}
-
-.envelope-content h3 { font-size: 40px; }
-
-.envelope-content p {
-  font-size: 10px;
-  letter-spacing: 2px;
-  margin-top: 10px;
-}
-
-.letter-paper {
-  display: none;
-  max-width: 680px;
-  margin: 35px auto 0;
-  padding: clamp(25px, 6vw, 55px);
-  background: #f4ead9;
-  color: #283044;
-  border-radius: 3px;
-  box-shadow: 0 20px 90px rgba(0,0,0,.4);
-  line-height: 1.9;
-  font-size: 14px;
-  text-align: left;
-}
-
-.letter-paper.open { display: block; animation: fadeUp 1s both; }
-
-.letter-paper h2 {
-  text-align: center;
-  color: #8d6b43;
-  font-size: 36px;
-  margin-bottom: 25px;
-}
-
-.letter-paper p { margin: 0 0 20px; }
-
-.letter-paper .signature {
-  text-align: center;
-  font-family: 'Dancing Script', cursive;
-  font-size: 26px;
-  color: #8d6b43;
-  margin-top: 35px;
-}
-
-/* WISHES */
-
-.wish-list {
-  display: grid;
-  gap: 20px;
-  max-width: 700px;
-  margin: 50px auto 0;
-}
-
-.wish {
-  padding: 30px;
-  border: 1px solid rgba(217,188,132,.22);
-  background: rgba(20,30,49,.7);
-  border-radius: 5px;
-  display: flex;
-  gap: 20px;
-  align-items: center;
-  text-align: left;
   transition: .4s;
 }
 
-.wish:hover { border-color: var(--gold); }
+.memory-card:hover {
+  transform: translateY(-8px) rotate(-1deg);
+  border-color: #e7c99460;
+}
 
-.wish-icon {
-  font-size: 28px;
-  min-width: 40px;
+.memory-card img {
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.memory-card p {
+  padding: 18px 5px 10px;
+  color: var(--pink);
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 21px;
   text-align: center;
 }
 
-.wish p {
-  line-height: 1.8;
-  font-size: 14px;
+.divider {
+  height: 1px;
+  width: 80px;
+  background: var(--gold);
+  margin: 35px auto;
+  opacity: .5;
 }
 
-/* PROMISES */
+.wrapped {
+  background: linear-gradient(180deg, #101126, #0b0c1b);
+}
 
-#promises {
-  background: linear-gradient(180deg, #080d1b, #121b2e, #080d1b);
+.wrapped-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 50px;
+}
+
+.wrapped-card {
+  border: 1px solid #e7c99425;
+  background: #ffffff05;
+  padding: 35px 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.wrapped-card .number {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--gold);
+  font-size: 45px;
+}
+
+.wrapped-card p {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 12px;
+  line-height: 1.7;
+}
+
+.letter-section {
+  background:
+    radial-gradient(ellipse at 50% 50%, #31243b, transparent 70%);
+}
+
+.envelope {
+  max-width: 550px;
+  margin: 50px auto 0;
+  padding: 50px 25px;
+  border: 1px solid #e7c99450;
+  border-radius: 8px;
+  background: linear-gradient(145deg, #19172b, #111323);
+  text-align: center;
+  box-shadow: 0 20px 80px #00000030;
+}
+
+.envelope .script {
+  font-size: 36px;
+  margin: 20px 0;
+}
+
+.wishes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 50px;
+}
+
+.wish-card {
+  padding: 30px 22px;
+  border: 1px solid #ffffff15;
+  background: #ffffff05;
+  border-radius: 8px;
+  line-height: 1.8;
+  color: #e6dce4;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+}
+
+.wish-card .emoji {
+  display: block;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.promises {
+  background: #101124;
 }
 
 .promise-list {
-  max-width: 720px;
-  margin: 50px auto 0;
-  display: grid;
-  gap: 18px;
+  max-width: 700px;
+  margin: 45px auto 0;
 }
 
 .promise {
-  position: relative;
-  padding: 28px;
-  border: 1px solid rgba(217,188,132,.22);
-  background: rgba(18,27,45,.7);
-  border-radius: 5px;
-  text-align: left;
+  padding: 25px 0;
+  border-bottom: 1px solid #ffffff15;
   display: flex;
   gap: 20px;
   align-items: flex-start;
-  transition: .5s;
-}
-
-.promise:hover {
-  transform: translateX(5px);
-  border-color: rgba(217,188,132,.65);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 23px;
+  line-height: 1.6;
 }
 
 .promise-number {
-  font-family: 'Cormorant Garamond', serif;
   color: var(--gold);
-  font-size: 30px;
-  min-width: 30px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  padding-top: 8px;
 }
 
-.promise p {
-  font-size: 14px;
-  line-height: 1.8;
-}
-
-.promise:last-child {
-  border-color: rgba(233,181,198,.45);
-  background: linear-gradient(135deg, rgba(233,181,198,.09), rgba(18,27,45,.7));
-}
-
-.promise:last-child p { color: var(--pink); }
-
-/* SECRET */
-
-#secret {
+.secret {
+  padding: 90px 20px;
   text-align: center;
-  background: radial-gradient(ellipse at center, #1a263d, #080d1b 70%);
-}
-
-.secret-box {
-  max-width: 500px;
-  margin: 40px auto;
+  background: radial-gradient(ellipse, #30213b, #080b19 70%);
 }
 
 .secret-message {
   display: none;
+  max-width: 600px;
+  margin: 35px auto 0;
   font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(27px, 6vw, 45px);
-  line-height: 1.5;
-  color: var(--gold-light);
-  margin-top: 35px;
+  font-size: 28px;
+  line-height: 1.7;
+  color: var(--pink);
 }
 
-.secret-message.show { display: block; animation: fadeUp 1.3s both; }
+.secret-message.show {
+  display: block;
+  animation: fadein .8s ease;
+}
 
-/* FINALE */
+@keyframes fadein {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
 
-#finale {
-  min-height: 100svh;
+.finale {
+  min-height: 90svh;
   display: flex;
-  flex-direction: column;
   justify-content: center;
   align-items: center;
-  text-align: center;
-  overflow: hidden;
-  background: radial-gradient(ellipse at center, #25324d 0%, #10182a 35%, #080d1b 75%);
+  background:
+    radial-gradient(ellipse at 50% 40%, #3b2a48, transparent 65%),
+    #080b19;
 }
 
-#finale h2 {
-  font-size: clamp(65px, 17vw, 130px);
+.finale h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(65px, 14vw, 130px);
+  font-weight: 400;
+  color: var(--gold);
   line-height: 1;
-  color: var(--gold-light);
-  text-shadow: 0 0 60px rgba(217,188,132,.2);
+  text-shadow: 0 0 50px #e7c99440;
 }
 
-.final-message {
-  max-width: 480px;
-  color: var(--muted);
-  line-height: 1.9;
-  font-size: 14px;
-  margin: 30px auto;
+.finale .script {
+  font-size: 35px;
+  margin: 25px 0;
 }
 
-.final-sign {
-  font-family: 'Dancing Script', cursive;
-  color: var(--pink);
-  font-size: 32px;
-  margin-top: 25px;
-}
-
-footer {
-  padding: 35px 20px;
+.footer {
   text-align: center;
-  font-size: 10px;
-  color: #777f91;
-  letter-spacing: 2px;
+  padding: 35px 20px;
+  color: #777687;
+  font-size: 11px;
+  letter-spacing: 1px;
 }
 
-/* REVEAL ANIMATIONS */
-
-.reveal {
-  opacity: 0;
-  transform: translateY(30px);
-  transition: opacity 1s ease, transform 1s ease;
-}
-
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* FIREWORKS */
-
-#fireworks {
-  position: absolute;
+.modal {
+  display: none;
+  position: fixed;
   inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
+  z-index: 100;
+  background: #050610ee;
+  overflow-y: auto;
+  padding: 25px 15px;
 }
 
-/* MOBILE */
-
-@media(max-width: 600px) {
-  .section { padding: 75px 20px; }
-
-  .memory-grid { gap: 12px; }
-
-  .memory-caption { padding: 12px; }
-  .memory-caption h3 { font-size: 20px; }
-  .memory-caption p { font-size: 11px; }
-
-  .wrapped-grid { gap: 10px; }
-  .wrap-card { padding: 23px 14px; }
-  .wrap-card .number { font-size: 35px; }
-
-  .wish { padding: 22px 18px; gap: 12px; }
-  .promise { padding: 23px 18px; gap: 12px; }
-
-  .letter-paper { font-size: 13px; }
-  .top-label { font-size: 10px; }
+.modal.open {
+  display: block;
+  animation: fadein .3s ease;
 }
 
-@media(prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: .01ms !important;
-    transition-duration: .01ms !important;
-    scroll-behavior: auto !important;
+.modal-content {
+  max-width: 750px;
+  margin: 25px auto;
+  padding: 40px 30px;
+  border: 1px solid #e7c99445;
+  background: linear-gradient(145deg, #19172b, #0d1020);
+  border-radius: 8px;
+  position: relative;
+}
+
+.modal-content h2 {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--gold);
+  font-size: 42px;
+  margin-bottom: 30px;
+}
+
+.letter-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  line-height: 1.9;
+  color: #e7dfe9;
+  white-space: pre-line;
+}
+
+.close-btn {
+  position: sticky;
+  top: 10px;
+  float: right;
+  z-index: 2;
+  border: 1px solid #e7c99470;
+  color: var(--gold);
+  background: #151426;
+  border-radius: 30px;
+  padding: 10px 18px;
+  font-size: 12px;
+}
+
+.music-control {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 50;
+  background: #18182a;
+  border: 1px solid #e7c99460;
+  color: var(--gold);
+  padding: 13px 18px;
+  border-radius: 30px;
+  font-size: 12px;
+}
+
+@media (max-width: 700px) {
+  section {
+    padding: 75px 18px;
+  }
+
+  .memory-grid,
+  .wrapped-grid,
+  .wishes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .memory-card img {
+    height: 380px;
+  }
+
+  .wrapped-card {
+    padding: 25px;
+  }
+
+  .modal-content {
+    padding: 30px 20px;
+  }
+
+  .letter-text {
+    font-size: 19px;
+  }
+
+  .promise {
+    font-size: 21px;
   }
 }
 </style>
@@ -634,298 +527,421 @@ footer {
 
 <body>
 
-<div class="top-label">A FILM BY US · 2026</div>
-
-<button class="music-control" id="musicBtn" onclick="toggleMusic()">
-  ♫ PLAY MUSIC
-</button>
-
-<audio id="music" loop preload="none">
-  <source src="music.mp3" type="audio/mpeg">
-</audio>
-
 <!-- INTRO -->
 
-<section id="intro" class="section">
-  <div class="stars" id="introStars"></div>
-  <div class="glow"></div>
+<section class="hero" id="home">
+  <div class="stars" id="stars"></div>
+  <div class="hero-glow"></div>
 
-  <div class="intro-content">
-    <p class="eyebrow">A little film about a year I'll never forget</p>
+  <div class="hero-content">
+    <div class="small-label">A little movie made just for you</div>
 
-    <h1 class="intro-year">2026</h1>
+    <h1>
+      THE LAST FRAME
+      <span>of 2026</span>
+    </h1>
 
-    <h2 class="intro-title">
-      The Last Frame<br>
-      <span class="script">of 2026</span>
-    </h2>
+    <div class="script">To my favourite person ♡</div>
 
-    <div class="line"></div>
-
-    <p class="intro-text">
-      365 days. A million memories.<br>
-      And one person who made this year<br>
-      a little more beautiful. ❤️
+    <p>
+      Some moments become memories.<br>
+      Some people become a part of every year.<br>
+      And some memories are simply irreplaceable.
     </p>
 
-    <button class="btn" onclick="startExperience()">
-      Start Our Movie ♡
-    </button>
-
-    <p style="font-size:10px;color:#777f91;margin-top:25px;letter-spacing:2px;">
-      A MEMORY FILM · MADE WITH LOVE
-    </p>
-  </div>
-</section>
-
-<!-- TRANSITION -->
-
-<section class="section center reveal">
-  <div class="container">
-    <p class="eyebrow">Before the clock turns</p>
-
-    <h2 class="section-title">
-      Some years pass.<br>
-      <span class="script">Some stay forever.</span>
-    </h2>
-
-    <p class="section-desc">
-      And then there are years that become special because of the
-      people we get to share them with. This is a little piece of mine.
-    </p>
-
-    <div class="line"></div>
-
-    <p class="script" style="font-size:27px;">
-      This one's for you, madam. ❤️
-    </p>
+    <a class="btn" href="#memories">Start Our Movie ♡</a>
   </div>
 </section>
 
 <!-- MEMORIES -->
 
-<section id="memories" class="section">
-  <div class="container center reveal">
-    <p class="eyebrow">Chapter One · The Memories</p>
+<section id="memories">
+  <div class="container center">
+    <div class="section-label">Chapter 01 · The memories</div>
 
-    <h2 class="section-title">
-      Our little <span class="script">2026</span>
+    <h2 class="heading">
+      A year that I'll<br>
+      <span class="script">always remember</span>
     </h2>
 
-    <p class="section-desc">
-      Not every moment was perfect. But somehow, the ordinary days
-      became memories I'd want to keep.
+    <p class="subheading">
+      Three little frames from a year that meant so much.
     </p>
-  </div>
 
-  <div class="container memory-grid">
+    <div class="memory-grid">
 
-    <!-- Replace photos/photo1.jpg with your own image path -->
-
-    <div class="memory-card reveal">
-      <div class="memory-image">
-        <img src="photos/photo1.jpg" alt="Our memory one"
-        onerror="this.style.display='none'">
+      <div class="memory-card">
+        <img src="photos/photo1.jpg" alt="Our first memory" loading="lazy">
+        <p>A moment worth keeping ♡</p>
       </div>
-      <div class="memory-caption">
-        <small>FRAME 01</small>
-        <h3>One of my favourite days</h3>
-        <p>Write the story behind this photo here.</p>
+
+      <div class="memory-card">
+        <img src="photos/photo2.jpg" alt="Another beautiful memory" loading="lazy">
+        <p>One of my favourite days 🥹</p>
       </div>
+
+      <div class="memory-card">
+        <img src="photos/photo3.jpg" alt="A special memory" loading="lazy">
+        <p>A memory I'll never forget ✨</p>
+      </div>
+
     </div>
 
-    <div class="memory-card reveal">
-      <div class="memory-image">
-        <img src="photos/photo2.jpg" alt="Our memory two"
-        onerror="this.style.display='none'">
-      </div>
-      <div class="memory-caption">
-        <small>FRAME 02</small>
-        <h3>The little things</h3>
-        <p>Some moments were special without even trying.</p>
-      </div>
-    </div>
+    <div class="divider"></div>
 
-    <div class="memory-card reveal">
-      <div class="memory-image">
-        <img src="photos/photo3.jpg" alt="Our memory three"
-        onerror="this.style.display='none'">
-      </div>
-      <div class="memory-caption">
-        <small>FRAME 03</small>
-        <h3>The chaos we created</h3>
-        <p>Our funny moments and all the madness.</p>
-      </div>
-    </div>
-
-    <div class="memory-card reveal">
-      <div class="memory-image">
-        <video src="videos/clip1.mp4" controls playsinline
-        preload="metadata"></video>
-      </div>
-      <div class="memory-caption">
-        <small>FRAME 04 · A LITTLE VIDEO</small>
-        <h3>Wish I could replay it</h3>
-        <p>One little video. A hundred little feelings.</p>
-      </div>
-    </div>
-
-    <div class="memory-card reveal">
-      <div class="memory-image">
-        <img src="photos/photo5.jpg" alt="Our memory five"
-        onerror="this.style.display='none'">
-      </div>
-      <div class="memory-caption">
-        <small>FRAME 05</small>
-        <h3>A moment worth keeping</h3>
-        <p>Some memories just deserve their own frame.</p>
-      </div>
-    </div>
-
-    <div class="memory-card reveal">
-      <div class="memory-image">
-        <img src="photos/photo6.jpg" alt="Our memory six"
-        onerror="this.style.display='none'">
-      </div>
-      <div class="memory-caption">
-        <small>FRAME 06</small>
-        <h3>And the story continues</h3>
-        <p>One year. So many memories. More to come.</p>
-      </div>
-    </div>
-
+    <p class="script" style="font-size:30px">
+      Time moves on, but these moments stay.
+    </p>
   </div>
 </section>
 
-<!-- WRAPPED -->
+<!-- 2026 WRAPPED -->
 
-<section class="section">
-  <div class="container center reveal">
-    <p class="eyebrow">Chapter Two · The Year in a Nutshell</p>
+<section class="wrapped">
+  <div class="container center">
+    <div class="section-label">Chapter 02 · Our little wrapped</div>
 
-    <h2 class="section-title">
-      Our <span class="script">2026 Wrapped</span>
+    <h2 class="heading">
+      2026 was special<br>
+      <span class="script">because of you</span>
     </h2>
 
-    <p class="section-desc">
-      If our year was a movie, these would be some of its favourite scenes.
-    </p>
-  </div>
+    <div class="wrapped-grid">
 
-  <div class="container wrapped-grid">
+      <div class="wrapped-card">
+        <div class="number">01</div>
+        <p>A year full of memories<br>that I'll always cherish.</p>
+      </div>
 
-    <div class="wrap-card reveal">
-      <div class="number">∞</div>
-      <p>Memories I wish I could relive</p>
+      <div class="wrapped-card">
+        <div class="number">∞</div>
+        <p>A friendship I wish<br>to keep forever.</p>
+      </div>
+
+      <div class="wrapped-card">
+        <div class="number">2027</div>
+        <p>A new year, more memories,<br>and hopefully more us.</p>
+      </div>
+
     </div>
-
-    <div class="wrap-card reveal">
-      <div class="number">01</div>
-      <p>Person who made my year extra special</p>
-    </div>
-
-    <div class="wrap-card reveal">
-      <div class="number">2026</div>
-      <p>A year I'll always remember</p>
-    </div>
-
-    <div class="wrap-card reveal">
-      <div class="number">2027</div>
-      <p>Another year of memories waiting for us</p>
-    </div>
-
   </div>
 </section>
 
 <!-- LETTER -->
 
-<section id="letter" class="section center">
-  <div class="container reveal">
+<section class="letter-section">
+  <div class="container center">
+    <div class="section-label">Chapter 03 · Something from my heart</div>
 
-    <p class="eyebrow">Chapter Three · A Letter Before Midnight</p>
-
-    <h2 class="section-title">
-      There's something<br>
-      <span class="script">I want you to read.</span>
+    <h2 class="heading">
+      A letter for<br>
+      <span class="script">my favourite person</span>
     </h2>
 
-    <p class="section-desc">
-      Before this year becomes a memory, I just want to tell you a few things.
-    </p>
+    <div class="envelope">
+      <div style="font-size:40px">💌</div>
+      <div class="script">Open when you're ready...</div>
 
-    <div class="envelope" onclick="openLetter()" id="envelope">
-      <div class="envelope-content">
-        <h3>For my bestest friend ❤️</h3>
-        <p>31 DECEMBER · 2026</p>
-        <p style="margin-top:22px;letter-spacing:3px;">
-          CLICK TO OPEN
-        </p>
-      </div>
-    </div>
-
-    <div class="letter-paper" id="letterPaper">
-
-      <h2>Happy 2027 ❤️</h2>
-
-      <p><b>Happy 2027 to my bestest friend !! 🥹❤️</b></p>
-
-      <p>
-        Meraa sabse pehla wish jaata hai aapko madam !! 🫶🏻
+      <p class="subheading" style="margin-bottom:25px">
+        Some things are easier to write than to say.
       </p>
 
-      <p>
-        Kuch bhii kehne se pehle I'm praying to Shrii jii and Shri Krishna
-        for us and our families, bhagwan kare ham dono and hamari families
-        hamesha khush rahe, healthy rahe aur hamesha achche rahe !!
-        🙏🏻 Praying to God to bless us forever !!
-      </p>
-
-      <p>
-        Abb secondly, let me apologise for every wo wala moment jab you
-        felt bad and hurt cuz of me !....Dil se kabhi nhii hotaa yaar ki
-        tujhe bura lage, but hota rehta haii, unn saari galtiyo ke liye
-        I'm so so sorry !! 🥹
-      </p>
-
-      <p>
-        Third thing I want to say is ki Thank Youu So much, kyuki teri
-        wajah se meraa 2026 jitna hona chahiye usse bhii zyada achchaa
-        gyaa !!....and I'll always miss the time jo jaata hi jaa rha haii,
-        cuz ye kabhii wapis nhii aayega !.....abb time ko jaane se toh koii
-        nhii rok saktaa but i wish/pray ki aane wale time maii tu hamesha
-        mere sath rahe ! ❤️
-      </p>
-
-      <p>
-        I know ki maii tujhe bohot pareshan kar deta hu and kahi na kahi
-        mujhse zyada kisi ne tujhe hurt nhii kiya hogaa, but inn sab ke
-        genuinely maii maafi maangta hu !! 🥺
-      </p>
-
-      <p>
-        At last, maii firse pray karta hu ki bhagwan ham dono ko and hamari
-        families ko hamesha khush rakhe and hamesha apni blessings hamare
-        upar banaye rakhe !! 🙏🏻✨
-      </p>
-
-      <p style="text-align:center;">
-        So ending 2026 with the blessings of Shree Jii And Shree Krishna,
-        and Entering in 2027 with the blessings of them only !! ❤️🙏🏻
-      </p>
-
-      <div class="signature">
-        Happy New Year, madam ❤️
-      </div>
-
+      <button class="btn" id="openLetter">Open My Letter ♡</button>
     </div>
   </div>
 </section>
 
 <!-- WISHES -->
 
-<section class="section">
-  <div class="container center reveal">
-    <p class="eyebrow">Chapter Four · Three Wishes</p>
+<section>
+  <div class="container center">
+    <div class="section-label">Chapter 04 · My wishes for you</div>
 
-    <h2 class="section-title">
-      All I 
+    <h2 class="heading">
+      Three wishes<br>
+      <span class="script">for our 2027</span>
+    </h2>
+
+    <div class="wishes-grid">
+
+      <div class="wish-card">
+        <span class="emoji">🙏🏻</span>
+        I Pray for the good health of both of us and our families !
+      </div>
+
+      <div class="wish-card">
+        <span class="emoji">✨</span>
+        I pray for a great successful future of both of us together !
+      </div>
+
+      <div class="wish-card">
+        <span class="emoji">🥹</span>
+        I pray ki meri ye sabse achchi dost ke chehre pe uskii wo sabse achchii smile hamesha rahe !!
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROMISES -->
+
+<section class="promises">
+  <div class="container center">
+    <div class="section-label">Chapter 05 · Things I promise</div>
+
+    <h2 class="heading">
+      Not just wishes,<br>
+      <span class="script">but promises too</span>
+    </h2>
+
+    <div class="promise-list">
+
+      <div class="promise">
+        <span class="promise-number">01</span>
+        <span>I promise ki jab bhii tujhe meri zarurat hogii, I'll always be there for you !.... zarurat na bhii ho toh bhii mai hu ! 🫶🏻</span>
+      </div>
+
+      <div class="promise">
+        <span class="promise-number">02</span>
+        <span>I'll never leave you alone ❤️</span>
+      </div>
+
+      <div class="promise">
+        <span class="promise-number">03</span>
+        <span>I'll always feel the same for youu !! 🥹</span>
+      </div>
+
+      <div class="promise">
+        <span class="promise-number">04</span>
+        <span>Terii jagah meri life maii koii nhii le sakta aur na maii kisi ko dunga kabhi !!... you're irreplaceable ! ♡</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SECRET MESSAGE -->
+
+<section class="secret">
+  <div class="container">
+    <div class="section-label">Chapter 06 · One last thing</div>
+
+    <h2 class="heading">
+      There's something<br>
+      <span class="script">I haven't told you yet...</span>
+    </h2>
+
+    <p class="subheading" style="margin-bottom:30px">
+      A little secret, just for you.
+    </p>
+
+    <button class="btn btn-outline" id="secretButton">
+      Reveal My Secret ✨
+    </button>
+
+    <div class="secret-message" id="secretMessage">
+      No matter how many years pass,<br>
+      how many things change,<br>
+      or how many new memories we make...<br><br>
+
+      I'll always be grateful that 2026<br>
+      gave me YOU. ❤️<br><br>
+
+      You're not just a memory of this year.<br>
+      You're someone I wish to keep<br>
+      in all the years that come. 🫶🏻
+    </div>
+  </div>
+</section>
+
+<!-- FINALE -->
+
+<section class="finale" id="finale">
+  <div class="container center">
+    <div class="section-label">The last frame · The next beginning</div>
+
+    <h2>HELLO<br>2027</h2>
+
+    <div class="script">With you, every year feels special ♡</div>
+
+    <p class="subheading" style="margin-bottom:35px">
+      Ending 2026 with gratitude.<br>
+      Entering 2027 with hope, prayers and blessings.
+    </p>
+
+    <p style="font-family:'Cormorant Garamond',serif;font-size:23px;line-height:1.8">
+      Praying to Shree Jii and Shree Krishna<br>
+      for us and our families. 🙏🏻
+    </p>
+
+    <div class="divider"></div>
+
+    <p class="script" style="font-size:30px">
+      Happy New Year, my bestest friend !!
+    </p>
+
+    <br>
+
+    <button class="btn btn-outline" id="replayButton">
+      ↺ Replay Our Movie
+    </button>
+  </div>
+</section>
+
+<footer class="footer">
+  MADE WITH LOVE · THE LAST FRAME OF 2026 ♡
+</footer>
+
+<!-- LETTER MODAL -->
+
+<div class="modal" id="letterModal" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+
+  <div class="modal-content">
+
+    <button class="close-btn" id="closeLetter">✕ Close Letter</button>
+
+    <h2 id="letterTitle">Happy 2027 ♡</h2>
+
+    <div class="letter-text">Happy 2027 to my bestest friend !!
+
+Meraa sabse pehla wish jaata hai aapko madam !! ❤️
+
+Kuch bhii kehne se pehle I'm praying to Shrii jii and Shri Krishna for us and our families, bhagwan kare ham dono and hamari families hamesha khush rahe, healthy rahe aur hamesha achche rahe !!.... Praying to God to bless us forever !! 🙏🏻
+
+Abb secondly, let me apologise for every wo wala moment jab you felt bad and hurt cuz of me !....Dil se kabhi nhii hotaa yaar ki tujhe bura lage, but hota rehta haii, unn saari galtiyo ke liye I'm so so sorry !! ❤️
+
+Third thing I want to say is ki Thank Youu So much, kyuki teri wajah se meraa 2026 jitna hona chahiye usse bhii zyada achchaa gyaa !!....and I'll always miss the time jo jaata hi jaa rha haii, cuz ye kabhii wapis nhii aayega !.....abb time ko jaane se toh koii nhii rok saktaa but i wish/pray ki aane wale time maii tu hamesha mere sath rahe ! 🥹
+
+I know ki maii tujhe bohot pareshan kar deta hu and kahi na kahi mujhse zyada kisi ne tujhe hurt nhii kiya hogaa, but inn sab ke genuinely maii maafi maangta hu !!
+
+At last, maii firse pray karta hu ki bhagwan ham dono ko and hamari families ko hamesha khush rakhe and hamesha apni blessings hamare upar banaye rakhe !!. 🙏🏻
+
+So ending 2026 with the blessings of Shree Jii And Shree Krishna, and Entering in 2027 with the blessings of them only !!
+
+Happy New Year once again ❤️🫶🏻</div>
+
+    <br><br>
+
+    <div class="center">
+      <button class="btn btn-outline" id="closeLetterBottom">Close Letter ♡</button>
+    </div>
+
+  </div>
+</div>
+
+<!-- MUSIC -->
+
+<audio id="bgMusic" loop preload="none">
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-control" id="musicButton">
+  ♫ Play Music
+</button>
+
+<!-- ALL JAVASCRIPT IS HERE -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  // Star background
+  const stars = document.getElementById("stars");
+
+  if (stars) {
+    for (let i = 0; i < 75; i++) {
+      const star = document.createElement("div");
+      star.className = "star";
+      star.style.left = Math.random() * 100 + "%";
+      star.style.top = Math.random() * 100 + "%";
+      star.style.animationDelay = Math.random() * 3 + "s";
+      stars.appendChild(star);
+    }
+  }
+
+  // Letter controls
+  const letterModal = document.getElementById("letterModal");
+
+  function openLetter() {
+    letterModal.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeLetter() {
+    letterModal.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  document.getElementById("openLetter").addEventListener("click", openLetter);
+  document.getElementById("closeLetter").addEventListener("click", closeLetter);
+  document.getElementById("closeLetterBottom").addEventListener("click", closeLetter);
+
+  // Clicking outside the letter closes it
+  letterModal.addEventListener("click", function (event) {
+    if (event.target === letterModal) {
+      closeLetter();
+    }
+  });
+
+  // Escape key closes the letter
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+      closeLetter();
+    }
+  });
+
+  // Secret message
+  const secretButton = document.getElementById("secretButton");
+  const secretMessage = document.getElementById("secretMessage");
+
+  secretButton.addEventListener("click", function () {
+    secretMessage.classList.toggle("show");
+
+    if (secretMessage.classList.contains("show")) {
+      secretButton.textContent = "Hide My Secret ♡";
+    } else {
+      secretButton.textContent = "Reveal My Secret ✨";
+    }
+  });
+
+  // Music play / pause
+  const music = document.getElementById("bgMusic");
+  const musicButton = document.getElementById("musicButton");
+
+  musicButton.addEventListener("click", async function () {
+
+    if (music.paused) {
+      try {
+        await music.play();
+        musicButton.textContent = "♫ Pause Music";
+      } catch (error) {
+        musicButton.textContent = "Music unavailable";
+        console.error("Music could not play:", error);
+      }
+    } else {
+      music.pause();
+      musicButton.textContent = "♫ Play Music";
+    }
+  });
+
+  // Keep button text correct if audio changes
+  music.addEventListener("play", function () {
+    musicButton.textContent = "♫ Pause Music";
+  });
+
+  music.addEventListener("pause", function () {
+    musicButton.textContent = "♫ Play Music";
+  });
+
+  // Replay the website
+  document.getElementById("replayButton").addEventListener("click", function () {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+
+});
+</script>
+
+</body>
+</html>
